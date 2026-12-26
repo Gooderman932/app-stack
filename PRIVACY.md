@@ -3,15 +3,15 @@
 **Effective date:** 2026-06-17
 **Operator:** Poor Dude Holdings LLC (Wyoming), through its operating subsidiaries.
 
-This is a template privacy policy. Customize the highlighted sections (`<<...>>`) for the specific application.
+This policy describes the data practices for this application.
 
 ## 1. Data we collect
 
 - **Account data:** name, email, hashed password, account creation timestamp.
-- **Application data:** <<list app-specific collected fields>> (e.g., meal preferences, case records, estimates, market-data queries).
+- **Application data:** the fields you enter in the application.
 - **Payment data:** processed by Google Play Billing. We never store full card numbers; we store only the Play purchase token / transaction record needed to verify the subscription.
 - **Telemetry:** request logs, error traces, device identifiers (used for fraud prevention and performance debugging).
-- **Sensitive categories** (where applicable): <<PHI, financial, government CUI — listed per app>>.
+- **Sensitive categories** (where applicable): only where the application expressly collects them.
 
 ## 2. Why we collect it
 
@@ -27,7 +27,7 @@ This is a template privacy policy. Customize the highlighted sections (`<<...>>`
 | Account data | While account is active + 30 days after deletion request |
 | Payment records | 7 years (IRS / Google Play requirements) |
 | Audit logs | 7 years (regulatory minimum) |
-| Application data | <<per-app, default 2 years inactivity>> |
+| Application data | retained while your account is active and deleted on request |
 | PHI (if applicable) | 6 years minimum (HIPAA), deleted on lawful request thereafter |
 | Telemetry | 90 days |
 
